@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /media/
+Sitemap: https://s2stadium.github.io/sitemap.xml
